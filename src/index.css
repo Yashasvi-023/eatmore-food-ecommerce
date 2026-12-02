@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #282622; background: #fbf7ef; font-synthesis: none; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, select, textarea { font: inherit; }
+::selection { background: #f2c7b4; color: #522b1d; }
+.container-wide { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
+.serif { font-family: 'Playfair Display', serif; }
+.reveal { animation: rise .65s cubic-bezier(.2,.75,.25,1) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes float { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-9px) rotate(1deg); } }
+.float { animation: float 5s ease-in-out infinite; }
+.food-img { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.food-card:hover .food-img { transform: scale(1.055); }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+.drawer-backdrop { animation: fade .2s ease-out; }
+.drawer-panel { animation: slide .28s cubic-bezier(.2,.8,.2,1); }
+@keyframes fade { from {opacity:0} to {opacity:1} }
+@keyframes slide { from {transform:translateX(30px);opacity:.7} to {transform:translateX(0);opacity:1} }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; } }
